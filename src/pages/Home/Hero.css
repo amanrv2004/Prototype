@@ -1,0 +1,114 @@
+/* --- 2. Hero Section Styles --- */
+.hero-section {
+  background-color: var(--bg-slate);
+  padding: 80px 0 60px 0;
+  text-align: center;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  max-width: 800px;
+  margin-bottom: 12px;
+}
+
+.highlight-text {
+  background: linear-gradient(135deg, var(--primary) 0%, #ff5e00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: var(--text-muted);
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.hero-search-container {
+  width: 100%;
+  max-width: 780px;
+  background-color: var(--bg-white);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--border);
+}
+
+.hero-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+}
+
+.hero-tab {
+  padding: 10px 24px;
+  border-radius: 99px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.hero-tab:hover {
+  color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.hero-tab.active {
+  background-color: var(--primary);
+  color: var(--bg-white);
+}
+
+.search-bar-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px 6px 6px 18px;
+  background-color: var(--bg-slate);
+  transition: all 0.2s ease;
+}
+
+.search-bar-wrapper:focus-within {
+  border-color: var(--primary);
+  background-color: var(--bg-white);
+  box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.1);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 15px;
+  color: var(--text-dark);
+}
+
+.search-submit-btn {
+  background-color: var(--primary);
+  color: var(--bg-white);
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.search-submit-btn:hover {
+  background-color: var(--primary-hover);
+  transform: scale(1.05);
+}

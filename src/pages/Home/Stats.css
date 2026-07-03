@@ -1,0 +1,65 @@
+/* --- 9. Stats Section Styles --- */
+.stats-section {
+  padding: 60px 0;
+  background-color: #0f172a;
+  color: var(--bg-white);
+  text-align: center;
+}
+
+.stats-header-title {
+  color: var(--bg-white);
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.stat-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  transform: translateY(-4px);
+}
+
+.stat-icon-wrapper {
+  margin-bottom: 16px;
+}
+
+.stat-info h4 {
+  color: var(--bg-white);
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.stat-info p {
+  font-size: 13px;
+  color: #94a3b8;
+  font-weight: 550;
+}

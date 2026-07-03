@@ -1,0 +1,237 @@
+.figma-auth-page {
+  background-color: #24434B;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  color: #ffffff;
+}
+
+.figma-auth-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 953px;
+  position: relative;
+}
+
+/* Left panel: Form elements */
+.figma-auth-left-panel {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 60px;
+  padding-left: 40px;
+}
+
+.figma-form-outer {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.figma-header-title h1 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.figma-form-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  color: #24434B;
+}
+
+/* Tabs bar styling */
+.figma-tabs-bar {
+  display: flex;
+  border-bottom: 2px solid #e2e8f0;
+  gap: 28px;
+  margin-bottom: 30px;
+}
+
+.figma-tab-btn {
+  padding: 10px 4px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #718096;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.figma-tab-btn.active {
+  color: #24434B;
+  border-bottom-color: #24434B;
+}
+
+/* Form controls */
+.figma-actual-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.figma-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.figma-form-group label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #718096;
+  letter-spacing: 0.05em;
+}
+
+.figma-form-group input {
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  color: #24434B;
+  font-weight: 500;
+}
+
+.figma-form-group input:focus {
+  background-color: #ffffff;
+  border-color: #24434B;
+  outline: none;
+}
+
+.figma-form-group input:disabled {
+  background-color: #edf2f7;
+  color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.figma-agreement-checkbox {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4a5568;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.figma-agreement-checkbox input {
+  margin-top: 3px;
+  accent-color: #24434B;
+  width: 16px;
+  height: 16px;
+}
+
+.figma-submit-btn {
+  background-color: #24434B;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(36, 67, 75, 0.2);
+}
+
+.figma-submit-btn:hover {
+  background-color: #1a3137;
+  transform: translateY(-1px);
+}
+
+.figma-instructions-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #4a5568;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Footer link button */
+.figma-form-footer-action {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.figma-footer-link-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.figma-footer-link-btn:hover {
+  opacity: 0.85;
+  text-decoration: underline;
+}
+
+/* Right panel: illustration layout */
+.figma-auth-right-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #24434B;
+  padding: 40px;
+}
+
+.figma-illustration-container {
+  width: 100%;
+  max-width: 540px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.figma-auth-graphic {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.figma-auth-graphic:hover {
+  transform: scale(1.02);
+}
+
+/* Mobile support */
+@media (max-width: 992px) {
+  .figma-auth-container {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .figma-auth-left-panel {
+    padding: 60px 24px;
+    justify-content: center;
+  }
+
+  .figma-auth-right-panel {
+    display: none; /* Hide illustrative panel on mobile */
+  }
+}
