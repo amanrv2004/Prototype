@@ -4,7 +4,7 @@ import { ShoppingCart, Heart } from "lucide-react";
 import "./Navbar.css";
 
 export default function Navbar() {
-  const cities = ["Delhi", "Noida", "Gurgaon", "Bangalore", "Mumbai"];
+  const cities = ["Delhi", "Noida", "Gurgaon", "Bangalore", "Mumbai","Gr.Noida"];
   const [location, setLocation] = useState("Delhi");
 
   return (
